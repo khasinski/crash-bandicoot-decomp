@@ -121,4 +121,10 @@ them, never code.
 
 Source publication follows [rage-racer-decomp](https://github.com/khasinski/rage-racer-decomp)
 and [parasite-eve-decomp](https://github.com/khasinski/parasite-eve-decomp).
-See [LICENSE.md](LICENSE.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+## License
+
+Project-authored source is released under the [MIT License](LICENSE).
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for external tools and references.
+
+This repository contains no game data, proprietary SDK files or compiler binaries.
+Crash Bandicoot and related trademarks and copyrights belong to their respective owners.
